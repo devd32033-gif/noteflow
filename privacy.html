@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - NoteFlow</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #4f46e5;
+            --bg-dark: #0f172a;
+            --text-light: #f8fafc;
+            --glass-bg: rgba(255, 255, 255, 0.05);
+            --glass-border: rgba(255, 255, 255, 0.1);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+            color: var(--text-light);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        nav {
+            padding: 2rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--glass-border);
+        }
+        .logo { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.5px; text-decoration: none; color: white;}
+        .nav-links { display: flex; gap: 2rem; }
+        .nav-links a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .content {
+            flex: 1;
+            padding: 4rem 10%;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        h1 { margin-bottom: 2rem; font-size: 2.5rem; }
+        h2 { margin-top: 2rem; margin-bottom: 1rem; color: #a5b4fc; }
+        p, ul { margin-bottom: 1rem; line-height: 1.6; color: #cbd5e1; }
+        ul { padding-left: 1.5rem; }
+        footer { padding: 2rem; text-align: center; color: #64748b; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">NoteFlow</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="delete-data.html">Delete Data</a>
+        </div>
+    </nav>
+
+    <div class="content">
+        <h1>Privacy Policy</h1>
+        <p><strong>Effective Date:</strong> March 2026</p>
+
+        <h2>1. Information We Collect</h2>
+        <p>We collect the following types of information when you use NoteFlow:</p>
+        <ul>
+            <li><strong>Personal Information:</strong> Includes your email address if you decide to create an account via Google Sign-In or email/password.</li>
+            <li><strong>Device & Usage Data:</strong> We may collect device identifiers and usage data through Firebase Analytics to improve the app.</li>
+            <li><strong>Advertising Data:</strong> We use Google AdMob for displaying ads. AdMob may collect and process device IDs and other data (like location or interaction data) to serve personalized or non-personalized ads, according to your consent choices.</li>
+        </ul>
+
+        <h2>2. How We Use Your Information</h2>
+        <p>The information we collect is used to:</p>
+        <ul>
+            <li>Provide and maintain the NoteFlow service.</li>
+            <li>Sync your notes across devices safely.</li>
+            <li>Understand usage patterns and improve user experience.</li>
+            <li>Display relevant advertisements via AdMob.</li>
+        </ul>
+
+        <h2>3. Third-Party Services</h2>
+        <p>We share necessary data with third-party service providers, primarily:</p>
+        <ul>
+            <li><strong>Firebase (Google):</strong> For authentication (Google Sign-in/Email), Firestore Database, and Analytics.</li>
+            <li><strong>Google AdMob:</strong> For displaying advertisements.</li>
+        </ul>
+
+        <h2>4. Your Rights & Choices</h2>
+        <p>You have the right to:</p>
+        <ul>
+            <li>Opt-in or opt-out of personalized ads via the privacy consent form presented in the app (Google UMP).</li>
+            <li>Access, update, or delete your account and data directly within the app settings.</li>
+        </ul>
+
+        <h2>5. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy, please contact us at contact@aacrazyenterprises.com.</p>
+    </div>
+
+    <footer>
+        &copy; 2026 AACrazyEnterprises. All rights reserved.
+    </footer>
+</body>
+</html>
